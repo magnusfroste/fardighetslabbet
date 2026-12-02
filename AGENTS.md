@@ -11,3 +11,6 @@ else has pushed, so before you change anything:
 4. Shipholm builds `main` after every push. Do not publish this app from a local copy with
    `upload_site` / `publish_site` – it would overwrite what others pushed.
 5. Say in your answer which commit you started from.
+6. Nothing may stay only on your machine. Before you say a task is done, commit and push everything
+   to `main`, then show `git status` (clean) and `git log -1 origin/main` (your commit). A change that
+   is not on GitHub does not exist: Shipholm builds only from `main`, and the next agent starts from it.
